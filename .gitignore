@@ -1,0 +1,39 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.sdf
+
+# VSCode
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.riderproject
+.rider/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Compiled source
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+
+# Shader cache
+ShaderDebugInfo/
