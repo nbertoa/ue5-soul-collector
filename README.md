@@ -3,7 +3,7 @@
 A third-person action game prototype built in Unreal Engine 5 using C++ and Blueprints, covering the core gameplay systems taught in the [Unreal Engine 5: The Ultimate Game Developer Course](https://www.udemy.com/course/unreal-engine-5-the-ultimate-game-developer-course/). The game features a player character who fights enemies, collects souls from slain foes, and gathers gold from breakable environment props.
 
 📺 [Gameplay Demo on YouTube](https://www.youtube.com/watch?v=BTNspJdBqho)
-📝 [Full breakdown on my blog](https://nbertoa.wordpress.com)
+📝 [Full breakdown on my blog](https://nbertoa.com/)
 
 ---
 
@@ -75,8 +75,8 @@ A third-person action game prototype built in Unreal Engine 5 using C++ and Blue
 ```
 SoulCollector/
 ├── Config/
-│   ├── DefaultEngine.ini       # World Partition, Lumen, VSM settings
-│   ├── DefaultInput.ini        # Legacy axis and action mappings
+│   ├── DefaultEngine.ini          # World Partition, Lumen, VSM settings
+│   ├── DefaultInput.ini           # Legacy axis and action mappings
 │   └── DefaultGame.ini
 ├── Source/
 │   └── SoulCollector/
@@ -132,9 +132,9 @@ Built following the [Unreal Engine 5: The Ultimate Game Developer Course](https:
 
 ## About
 
-**Nicolás Bertoa** — Unreal Engine developer with 14+ years of professional experience, focused on C++ and gameplay systems.
+**Nicolás Bertoa** — Senior R&D Prototyping Engineer with 15+ years of professional experience, including R&D work for DreamWorks Animation and Sony Interactive Entertainment. Focused on Unreal Engine, C++, real-time systems, and technical prototyping.
 
-🌐 [Portfolio](https://nbertoa.wordpress.com) | 🎬 [Demo Reels](https://nbertoa.wordpress.com/demo-reels/)
+🌐 [Portfolio](https://nbertoa.com/) | 🎬 [Demo Reels](https://nbertoa.com/demo-reels/)
 
 ---
 
